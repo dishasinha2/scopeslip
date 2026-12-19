@@ -9,7 +9,7 @@
 @media(max-width:860px){.grid{grid-template-columns:1fr}.plane{display:none}main,nav,footer{max-width:600px}.hero{padding:30px 0}.hero p{font-size:16px}.panel,.stage{padding:20px}.paper{padding:23px}nav{height:68px}.brand{font-size:21px}nav .link{display:none}.actions{gap:6px}.actions button,.tabs button{padding:10px}.inputs{gap:12px}.row{flex-wrap:wrap}}
 @media print{body,.stage{background:white}nav,.hero,.panel,.tabs,.actions,.muted,footer,#status,.paper:after{display:none}.grid,.print,#quote{display:block!important}#email{display:none!important}.paper{box-shadow:none;padding:0}.paper p{break-inside:avoid}.print{margin-top:50px;font-size:12px;color:#555}}
 </style></head><body>
-<nav><a class="brand" href="#"><svg viewBox="0 0 40 40"><rect width="40" height="40" fill="#2949e8" rx="11"/><path fill="white" d="M7 12h26l-7 7H6zm7 10h20l-7 7H7z"/></svg>ScopeSlip</a><div class="row"><button class="link" id="share">Share tool</button><button id="studio">Studio edition</button></div></nav>
+<nav><a class="brand" href="./"><svg viewBox="0 0 40 40"><rect width="40" height="40" fill="#2949e8" rx="11"/><path fill="white" d="M7 12h26l-7 7H6zm7 10h20l-7 7H7z"/></svg>ScopeSlip</a><div class="row"><button class="link" id="share">Share tool</button><button id="studio">Studio edition</button></div></nav>
 <main><div class="hero"><h1>Get paid for the <em>extras.</em></h1><p>Turn “one more thing” into a clear quote and a client-ready reply.</p>
 <svg class="plane" viewBox="0 0 310 135" fill="none" aria-hidden="true"><path d="M6 93C92 150 154 55 107 55S82 157 214 71" stroke="#4261ef" stroke-width="2" stroke-dasharray="6 6"/><path d="M180 42 299 9 251 102 228 65Z" fill="#3658f5"/><path d="M180 42 299 9 215 56Z" fill="#7591ff"/><path d="M215 56 299 9 229 67 216 89Z" fill="#b7c9ff"/><path d="M216 89 229 67 238 82Z" fill="#1935b2"/><path d="m170 28 26-7m-13 42 15 4m64 34 15-26" stroke="#7894fe" stroke-width="2.5" stroke-linecap="round"/></svg></div>
 <div class="grid"><section class="panel"><div class="row"><h2>Change details</h2><button id="clear" class="link">Clear example</button></div>
@@ -27,7 +27,7 @@
 <article id="email" hidden><div class="eyebrow">CLIENT REPLY</div><h2 id="subject"></h2><div class="rule"></div><p id="body"></p></article></div>
 <div class="actions"><button class="primary" id="copy">Copy reply</button><button id="pdf">Print / Save PDF</button></div><div id="status" role="status"></div><p class="muted">Free to use · No signup required</p></section></div>
 <section class="panel guide"><h2 id="guideTitle">How to quote an extra revision</h2><p id="guideBody">Start with what you agreed to deliver. Describe the new request separately, estimate the extra hours and state how delivery will change. Send the reply and wait for written approval before starting.</p>
-<a href="#web-design-change-order">Web design example</a><a href="#video-revision-quote">Video revision example</a><a href="#copywriting-change-order">Copywriting example</a></section></main>
+<a href="./web-design-change-order.html">Web design change order template</a> <a href="./video-revision-quote.html">Video editing revision quote template</a> <a href="./copywriting-change-order.html">Copywriting change order template</a></section></main>
 <footer><small>ScopeSlip · Free freelance change orders</small><button class="link" id="share2">Share with a freelancer</button></footer>
 <dialog id="modal"><div class="row"><h2>Studio edition</h2><button id="close">Close</button></div><p>Want your own branding? Request an offline edition with your logo, default rates and a custom PDF footer.</p><p><strong>Proposed price · US$49 once</strong><br>Available by inquiry. No payment or commitment today.</p><br><a class="button primary" target="_blank" rel="noopener" href="https://my-porfolio-kappa-two.vercel.app/">Contact Disha via portfolio</a><p role="status" id="result"></p></dialog>
 <script>const $=id=>document.getElementById(id), val=id=>$(id).value.trim(), put=(id,s)=>$(id).textContent=s
@@ -72,4 +72,4 @@ $('share').onclick=$('share2').onclick=async()=>{let url='https://dishasinha2.gi
 $('studio').onclick=()=>$('modal').showModal();$('close').onclick=()=>$('modal').close()
 load(location.hash.includes('video')?1:location.hash.includes('copywriting')?2:0)
 
-document.querySelectorAll('.guide a').forEach((a,i)=>a.onclick=e=>{e.preventDefault();load(i);document.querySelector('.grid').scrollIntoView()})</script></body></html>
+</script></body></html>
